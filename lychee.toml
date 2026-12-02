@@ -22,4 +22,6 @@ exclude = [
   '^https://fonts\.(googleapis|gstatic)\.com',
   # Bloqueiam requisições automáticas (403) mesmo com o link funcionando
   '^https://www\.udemy\.com/',
+  # Páginas de playlist do YouTube recusam o verificador (erro de HTTP/2), mesmo abrindo normalmente
+  '^https://(www\.)?youtube\.com/playlist',
 ]
