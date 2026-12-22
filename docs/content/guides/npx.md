@@ -64,7 +64,9 @@ Se os três comandos retornarem um número de versão (e não um erro de "comand
 
 ## 4. Habilite o Yarn
 
-O Yarn é um gerenciador de pacotes alternativo ao `npm`, usado por projetos como o Backstage. Ele **não** vem junto com o Node.js: a forma recomendada de instalá-lo é pelo [Corepack](https://yarnpkg.com/getting-started/install), que baixa automaticamente a versão do Yarn que cada projeto pede.
+O Yarn é um gerenciador de pacotes alternativo ao `npm`, usado por projetos como o Backstage. Ele **não** vem junto com o Node.js. Aqui vamos instalá-lo pelo Corepack, que baixa automaticamente a versão do Yarn que cada projeto pede no campo `packageManager` do `package.json` (o Backstage, por exemplo, pede o Yarn 4).
+
+> O [site oficial do Yarn](https://yarnpkg.com/getting-started) passou a recomendar o Yarn Switch, um instalador próprio pensado para as versões mais novas. Para os projetos deste roadmap, o Corepack continua funcionando.
 
 ```bash
 npm install -g corepack
