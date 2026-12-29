@@ -455,7 +455,11 @@ npx <span class="nt">--version</span>
 
 <h2 id="4-habilite-o-yarn">4. Habilite o Yarn</h2>
 
-<p>O Yarn é um gerenciador de pacotes alternativo ao <code class="language-plaintext highlighter-rouge">npm</code>, usado por projetos como o Backstage. Ele <strong>não</strong> vem junto com o Node.js: a forma recomendada de instalá-lo é pelo <a href="https://yarnpkg.com/getting-started/install">Corepack</a>, que baixa automaticamente a versão do Yarn que cada projeto pede.</p>
+<p>O Yarn é um gerenciador de pacotes alternativo ao <code class="language-plaintext highlighter-rouge">npm</code>, usado por projetos como o Backstage. Ele <strong>não</strong> vem junto com o Node.js. Aqui vamos instalá-lo pelo Corepack, que baixa automaticamente a versão do Yarn que cada projeto pede no campo <code class="language-plaintext highlighter-rouge">packageManager</code> do <code class="language-plaintext highlighter-rouge">package.json</code> (o Backstage, por exemplo, pede o Yarn 4).</p>
+
+<blockquote>
+  <p>O <a href="https://yarnpkg.com/getting-started">site oficial do Yarn</a> passou a recomendar o Yarn Switch, um instalador próprio pensado para as versões mais novas. Para os projetos deste roadmap, o Corepack continua funcionando.</p>
+</blockquote>
 
 <div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>npm <span class="nb">install</span> <span class="nt">-g</span> corepack
 corepack <span class="nb">enable</span>
